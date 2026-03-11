@@ -1,0 +1,5 @@
+#Neglect .env file from being tracked by git, as it contains sensitive information like API keys and email addresses.
+.env
+
+#_pycache__ directories contain compiled Python files and should not be tracked by git.
+__pycache__/
